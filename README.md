@@ -1,14 +1,15 @@
+
 <!-- OMKAR SHANKAR MUTAL — GITHUB PROFILE -->
 
 <div align="center">
 
-<a href="https://dev-omkar-portfolio.vercel.app/">
+<a href="https://developer-omkar-portfoliov2.vercel.app/">
   <img src="./assets/hero/omkar-hero.svg" width="100%" alt="Omkar Mutal — Full Stack Developer and AI Builder" />
 </a>
 
-<img src="https://developeromkarm1102.github.io/assets/contributions.svg" width="100%" alt="GitHub contribution graph — live GitHub data" />
+<img src="https://developeromkarm1102.github.io/developeromkarM1102/assets/contributions.svg" width="100%" alt="GitHub contribution graph — live GitHub data" />
 
-<img src="https://developeromkarm1102.github.io/assets/github-stats.svg" width="100%" alt="Live GitHub statistics and coding activity" />
+<img src="https://developeromkarm1102.github.io/developeromkarM1102/assets/github-stats.svg" width="100%" alt="Live GitHub statistics and coding activity" />
 
 <img src="./assets/tech-stack/techstack.svg" width="100%" alt="Technologies and tools I work with" />
 
