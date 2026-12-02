@@ -6,9 +6,9 @@
   <img src="./assets/hero/omkar-hero.svg" width="100%" alt="Omkar Mutal — Full Stack Developer and AI Builder" />
 </a>
 
-<img src="./assets/contributions/contributions.svg" width="100%" alt="GitHub contribution graph" />
+<img src="https://developeromkarm1102.github.io/assets/contributions.svg" width="100%" alt="GitHub contribution graph — live GitHub data" />
 
-<img src="./assets/statistics/github-stats.svg" width="100%" alt="GitHub statistics and coding activity" />
+<img src="https://developeromkarm1102.github.io/assets/github-stats.svg" width="100%" alt="Live GitHub statistics and coding activity" />
 
 <img src="./assets/tech-stack/techstack.svg" width="100%" alt="Technologies and tools I work with" />
 
